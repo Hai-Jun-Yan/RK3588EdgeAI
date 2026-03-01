@@ -1,0 +1,20 @@
+{
+  "channels": [
+    { "id": 0,  "url": "rtsp://127.0.0.1:8554/live/cam0", "name": "Cam_0",  "enabled": true },
+    { "id": 1,  "url": "rtsp://127.0.0.1:8554/live/cam0", "name": "Cam_1",  "enabled": true },
+    { "id": 2,  "url": "rtsp://127.0.0.1:8554/live/cam0", "name": "Cam_2",  "enabled": true },
+    { "id": 3,  "url": "rtsp://127.0.0.1:8554/live/cam0", "name": "Cam_3",  "enabled": true },
+    { "id": 4,  "url": "rtsp://127.0.0.1:8554/live/cam0", "name": "Cam_4",  "enabled": true },
+    { "id": 5,  "url": "rtsp://127.0.0.1:8554/live/cam0", "name": "Cam_5",  "enabled": true },
+    { "id": 6,  "url": "rtsp://127.0.0.1:8554/live/cam0", "name": "Cam_6",  "enabled": true },
+    { "id": 7,  "url": "rtsp://127.0.0.1:8554/live/cam0", "name": "Cam_7",  "enabled": true },
+    { "id": 8,  "url": "rtsp://127.0.0.1:8554/live/cam0", "name": "Cam_8",  "enabled": true },
+    { "id": 9,  "url": "rtsp://127.0.0.1:8554/live/cam0", "name": "Cam_9",  "enabled": true },
+    { "id": 10, "url": "rtsp://127.0.0.1:8554/live/cam0", "name": "Cam_10", "enabled": true },
+    { "id": 11, "url": "rtsp://127.0.0.1:8554/live/cam0", "name": "Cam_11", "enabled": true },
+    { "id": 12, "url": "rtsp://127.0.0.1:8554/live/cam0", "name": "Cam_12", "enabled": true },
+    { "id": 13, "url": "rtsp://127.0.0.1:8554/live/cam0", "name": "Cam_13", "enabled": true },
+    { "id": 14, "url": "rtsp://127.0.0.1:8554/live/cam0", "name": "Cam_14", "enabled": true },
+    { "id": 15, "url": "rtsp://127.0.0.1:8554/live/cam0", "name": "Cam_15", "enabled": true }
+  ]
+}
